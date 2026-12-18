@@ -1,0 +1,6 @@
+{
+  "name": "Flipkart - Online Shopping Marketplace & Admin Platform",
+  "description": "A complete Flipkart e-commerce marketplace featuring 1,000+ products across Mobiles, Electronics, Fashion, Home, Appliances, Grocery, Beauty, Toys, Books, Automotive and Sports, with celebrity promotional campaigns, voice search, SuperCoins loyalty, gift cards, customer accounts, and an enterprise admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

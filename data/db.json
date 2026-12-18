@@ -1,0 +1,59 @@
+{
+  "adminConfig": {
+    "passwordHash": "2c5468c380cabdf9796722f99e945d6f78857beeb7e56479c237240f351de49e",
+    "requirePasswordChange": true,
+    "updatedAt": "2026-11-05T04:25:06.605Z"
+  },
+  "users": [
+    {
+      "id": "cust-101",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@example.com",
+      "mobile": "9876543210",
+      "passwordHash": "aa6fabaeadd10e8570db1dbda51adb94e9fef053f531e6b823b7ad162fd9095e",
+      "role": "customer",
+      "status": "Active",
+      "createdAt": "2026-10-15T10:30:00.000Z",
+      "addresses": [
+        {
+          "id": "addr-1",
+          "name": "Priya Sharma",
+          "mobile": "9876543210",
+          "pincode": "560034",
+          "locality": "Koramangala 4th Block",
+          "addressLine": "Flat 402, Sunshine Residency, 80 Feet Road",
+          "city": "Bengaluru",
+          "state": "Karnataka",
+          "type": "HOME",
+          "isDefault": true
+        }
+      ]
+    },
+    {
+      "id": "cust-102",
+      "name": "Rahul Verma",
+      "email": "rahul.verma@example.com",
+      "mobile": "9811223344",
+      "passwordHash": "98ec654a8df28f8f0f8f02220483d46916b85017de0b74d8ec755c28cb8539a8",
+      "role": "customer",
+      "status": "Active",
+      "createdAt": "2026-10-20T14:15:00.000Z",
+      "addresses": [
+        {
+          "id": "addr-2",
+          "name": "Rahul Verma",
+          "mobile": "9811223344",
+          "pincode": "400001",
+          "locality": "Fort Area",
+          "addressLine": "12B, Heritage Chambers, M.G. Road",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "type": "WORK",
+          "isDefault": true
+        }
+      ]
+    }
+  ],
+  "sessions": {},
+  "storeData": {}
+}
